@@ -1,0 +1,4 @@
+tensorflow-intel==2.10.1
+numpy
+matplotlib
+scikit-learn
