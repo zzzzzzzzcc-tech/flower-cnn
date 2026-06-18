@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 数据集（太大）
+outputs/datasets/
+outputs/datasets.zip
+
+# 模型文件（可选，太大）
+# *.keras
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+Thumbs.db
+.DS_Store
